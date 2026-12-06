@@ -1,0 +1,12 @@
+[
+  {
+    "fixture": "clean",
+    "status": "structural_checks_passed",
+    "findings": 0
+  },
+  {
+    "fixture": "review",
+    "status": "needs_review",
+    "findings": 4
+  }
+]

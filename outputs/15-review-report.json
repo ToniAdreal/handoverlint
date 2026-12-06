@@ -1,0 +1,28 @@
+{
+  "status": "needs_review",
+  "issues": [
+    {
+      "code": "STATE",
+      "path": "items[0]",
+      "detail": "Explicit documented/unknown/not_recorded state required"
+    },
+    {
+      "code": "EVIDENCE_MISSING",
+      "path": "items[2]",
+      "detail": "Referenced source not found"
+    },
+    {
+      "code": "OWNER_MISSING",
+      "path": "items[2]",
+      "detail": "Pending action has no owner"
+    },
+    {
+      "code": "DUE_BEFORE_HANDOFF",
+      "path": "items[2]",
+      "detail": "Due time precedes handoff timestamp"
+    }
+  ],
+  "checked_items": 3,
+  "input_sha256": "daf72fa5bf3c951e16b8385b1511e3c43523930c0c8663ee7d19a86f9e8c9d22",
+  "limits": "Synthetic demo. Structural checks only. Exact quote is not proof of clinical correctness. Human review required."
+}

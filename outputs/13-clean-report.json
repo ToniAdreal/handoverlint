@@ -1,0 +1,7 @@
+{
+  "status": "structural_checks_passed",
+  "issues": [],
+  "checked_items": 3,
+  "input_sha256": "a32e9fd20286982db00c95e2e93aba3d8e8647db8a26808f26ab63d7c71afd3e",
+  "limits": "Synthetic demo. Structural checks only. Exact quote is not proof of clinical correctness. Human review required."
+}

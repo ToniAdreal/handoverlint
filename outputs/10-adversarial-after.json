@@ -1,0 +1,161 @@
+{
+  "label": "Separately authored synthetic adversarial checks; not an external or clinical benchmark",
+  "passed": 16,
+  "total": 16,
+  "cases": [
+    {
+      "case": "Whitespace author",
+      "expected": [
+        "REQUIRED"
+      ],
+      "actual": [
+        "REQUIRED"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Nontext record id",
+      "expected": [
+        "METADATA_TYPE"
+      ],
+      "actual": [
+        "METADATA_TYPE"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Unsupported array category",
+      "expected": [
+        "CATEGORY",
+        "CATEGORY_ABSENT"
+      ],
+      "actual": [
+        "CATEGORY",
+        "CATEGORY_ABSENT"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Array state",
+      "expected": [
+        "STATE"
+      ],
+      "actual": [
+        "STATE"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Array source reference",
+      "expected": [
+        "EVIDENCE_MISSING"
+      ],
+      "actual": [
+        "EVIDENCE_MISSING"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Numeric source text",
+      "expected": [
+        "QUOTE_MISMATCH",
+        "SOURCE_TEXT"
+      ],
+      "actual": [
+        "QUOTE_MISMATCH",
+        "SOURCE_TEXT"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Unknown carries asserted value",
+      "expected": [
+        "STATE_VALUE_CONFLICT"
+      ],
+      "actual": [
+        "STATE_VALUE_CONFLICT"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Not recorded carries asserted value",
+      "expected": [
+        "STATE_VALUE_CONFLICT"
+      ],
+      "actual": [
+        "STATE_VALUE_CONFLICT"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Empty evidence quote",
+      "expected": [
+        "QUOTE_MISMATCH"
+      ],
+      "actual": [
+        "QUOTE_MISMATCH"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Source id blank",
+      "expected": [
+        "EVIDENCE_MISSING",
+        "SOURCE_ID"
+      ],
+      "actual": [
+        "EVIDENCE_MISSING",
+        "SOURCE_ID"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Invalid due date",
+      "expected": [
+        "DUE_TIME"
+      ],
+      "actual": [
+        "DUE_TIME"
+      ],
+      "pass_case": true
+    },
+    {
+      "case": "Timezone offset same instant",
+      "expected": [],
+      "actual": [],
+      "pass_case": true
+    },
+    {
+      "case": "Explicit unknown stays unknown",
+      "expected": [],
+      "actual": [],
+      "pass_case": true
+    },
+    {
+      "case": "HTML-shaped quote treated as data",
+      "expected": [],
+      "actual": [],
+      "pass_case": true
+    },
+    {
+      "case": "Unrelated exact quote accepted structurally",
+      "expected": [],
+      "actual": [],
+      "pass_case": true
+    },
+    {
+      "case": "Composite provenance/time fault",
+      "expected": [
+        "DUE_BEFORE_HANDOFF",
+        "EVIDENCE_MISSING",
+        "OWNER_MISSING"
+      ],
+      "actual": [
+        "DUE_BEFORE_HANDOFF",
+        "EVIDENCE_MISSING",
+        "OWNER_MISSING"
+      ],
+      "pass_case": true
+    }
+  ]
+}

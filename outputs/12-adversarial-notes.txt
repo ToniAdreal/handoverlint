@@ -1,0 +1,6 @@
+HandoverLint v1.1 bounded follow-up, 7 November 2026
+Separately authored synthetic challenge suite: 16 cases, not an independent human, clinical or external benchmark.
+Initial result 11/16 expected-code matches. Four real missing checks: blank author, nontext record ID, unknown state with asserted value, not-recorded state with asserted value. One test-spec correction: unsupported category also correctly emits CATEGORY_ABSENT; original expectation omitted that companion finding.
+Patched nonempty metadata checks, metadata text types and state/value conflicts. Final 16/16 expected-code matches; original 26 regression tests still pass. No exceptions across challenge suite.
+Negative controls: an unrelated exact quote still passes structural matching. This is deliberate recorded limitation, not clinical truth validation. HTML-shaped strings remain text in UI; no semantic claims. These cases do not establish general security or clinical safety.
+No model, patient data, production deployment, external publication or license change.
