@@ -1,0 +1,34 @@
+{
+  "record_id": "SYN-002",
+  "patient_alias": "Synthetic person A",
+  "author": "Demo reviewer",
+  "created_at": "2026-11-07T09:00:00Z",
+  "sources": [
+    {
+      "id": "S1",
+      "text": "Synthetic note: allergy status not recorded. Follow-up task: verify appointment with reviewer B by 10:00 UTC."
+    }
+  ],
+  "items": [
+    {
+      "id": "I1",
+      "category": "allergies",
+      "state": ""
+    },
+    {
+      "id": "I2",
+      "category": "medications",
+      "state": "unknown"
+    },
+    {
+      "id": "I3",
+      "category": "pending_actions",
+      "state": "documented",
+      "value": "Verify appointment",
+      "source_id": "missing",
+      "quote": "verify appointment with reviewer B by 10:00 UTC",
+      "owner": "",
+      "due_at": "2026-11-07T08:00:00Z"
+    }
+  ]
+}
